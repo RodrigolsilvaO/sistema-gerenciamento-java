@@ -1,0 +1,34 @@
+# Arquivos compilados Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Diretorio de build
+/out/
+/build/
+/bin/
+/target/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+*~
+nbproject/
+nb-dist/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
